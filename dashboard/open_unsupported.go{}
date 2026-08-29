@@ -10,3 +10,6 @@ import (
 func openWithDefaultApp(target string) error {
 	return fmt.Errorf("opening URLs is not supported on %s", runtime.GOOS)
 }
+command{operate}
+çommandč{ć}
+
